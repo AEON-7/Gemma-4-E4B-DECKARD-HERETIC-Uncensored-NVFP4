@@ -150,7 +150,7 @@ This creates two distinct KV cache groups within the drafter, which the `eagle_p
 
 ## License
 
-This model inherits the [Gemma license](https://ai.google.dev/gemma/terms) from Google.
+This model inherits the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) from Google.
 
 ---
 
